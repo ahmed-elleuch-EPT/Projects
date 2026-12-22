@@ -52,16 +52,11 @@ Tuned LightGBM on the held-out test set (814 records):
 | File | Content |
 | :-- | :-- |
 | `marine_accident_ml.ipynb` | Full executed pipeline: leakage audit, EDA, preprocessing, cross-validation, tuning, test evaluation and model export |
-| `maritime_accident_app.py` | Streamlit prototype that loads the exported model and predicts severity from user inputs, with a map of the location |
 
 ## Run it
 
 ```bash
 pip install pandas numpy scikit-learn xgboost lightgbm matplotlib seaborn joblib
 jupyter nbconvert --to notebook --execute marine_accident_ml.ipynb   # needs the data file; writes best_model.pkl
-
-pip install streamlit folium streamlit-folium
-streamlit run maritime_accident_app.py
 ```
 
-**Note on the app:** it is a prototype. Some of its input options (for example the sea areas) do not yet use the same category names as the training data, so the model treats them as unknown values. Its predictions are for demonstration only.
