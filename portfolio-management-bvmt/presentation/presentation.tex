@@ -1,0 +1,204 @@
+\documentclass[10pt,aspectratio=169]{beamer}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[french]{babel}
+\usepackage{booktabs,graphicx,amsmath}
+\usetheme{default}
+\usecolortheme{default}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{footline}[frame number]
+\definecolor{acc}{HTML}{257de0}
+\definecolor{ink}{HTML}{191919}
+\setbeamercolor{frametitle}{fg=ink}
+\setbeamercolor{title}{fg=ink}
+\setbeamercolor{structure}{fg=acc}
+\setbeamerfont{frametitle}{series=\bfseries,size=\large}
+\graphicspath{{../figures/}}
+\newcommand{\tab}[1]{\input{../rapport/tables/#1}}
+\newcommand{\key}[1]{{\color{acc}\textbf{#1}}}
+
+\title{Gestion d'un portefeuille actions sur la Bourse de Tunis}
+\subtitle{Choix sectoriel, Markowitz, stratégies alternatives et machine learning\\ 02/01/2025 -- 17/06/2026}
+\author{Module Gestion de portefeuille}
+\date{}
+
+\begin{document}
+\begin{frame}\titlepage\end{frame}
+
+\begin{frame}{Le mandat et le protocole}
+\begin{columns}[T]
+\column{0.5\textwidth}
+\textbf{Mandat}
+\begin{itemize}
+\item Capital : \key{1\,000\,000 TND}
+\item \key{20\,\%} en SICAV obligataires (7\,\% par an, hypothèse)
+\item \key{80\,\%} en actions, réparties entre les secteurs choisis
+\item Frais : 0,4\,\% du montant négocié
+\item Contraintes : pas de vente à découvert, au plus 30\,\% par secteur
+\end{itemize}
+\column{0.5\textwidth}
+\textbf{Protocole sans biais d'anticipation}
+\begin{itemize}
+\item \key{2024} : estimation et apprentissage uniquement
+\item \key{2025 -- juin 2026} : investissement hors échantillon (366 séances)
+\item Rebalancement mensuel (18 décisions), uniquement avec l'information disponible à la date de décision
+\item Données : 14 indices BVMT. Ce sont des \emph{paniers sectoriels}, pas des sociétés individuelles
+\end{itemize}
+\end{columns}
+\end{frame}
+
+\begin{frame}{Choix des firmes : 8 secteurs faiblement corrélés}
+\begin{columns}[c]
+\column{0.5\textwidth}
+\includegraphics[width=\textwidth]{fig_correlations_2024.pdf}
+\column{0.5\textwidth}
+\begin{itemize}
+\item Exclusion des \key{agrégats} redondants : Sociétés financières/Banques ($\rho=0,99$), Services aux consommateurs/Distribution (1,00), etc.
+\item Corrélation moyenne entre secteurs : \key{0,09}. Le gain de diversification est très important.
+\item Sept secteurs sur huit ont battu le taux sans risque en 2024.
+\item Aucune exclusion sur la base du rendement 2024 : l'estimation est trop bruitée. La Distribution, dernière en 2024, a été la première en 2025.
+\end{itemize}
+\end{columns}
+\end{frame}
+
+\begin{frame}{Profil des secteurs en 2024}
+\centering\resizebox{0.95\textwidth}{!}{\tab{profil2024.tex}}
+\vspace{0.6em}
+\begin{itemize}\small
+\item Banques : premier poids de la cote et très corrélées au TUNINDEX (0,87).
+\item Services financiers et Matériaux de base : meilleurs Sharpe en 2024.
+\item Distribution, Services financiers, Assurances : risque peu lié au marché.
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Markowitz : frontière efficiente (estimation 2024)}
+\begin{columns}[c]
+\column{0.58\textwidth}
+\includegraphics[width=\textwidth]{fig_frontiere_2024.pdf}
+\column{0.42\textwidth}
+\small
+\begin{itemize}
+\item $\Sigma$ estimée par \key{Ledoit-Wolf}
+\item $\mu$ \key{rétréci} de 50\,\% vers la moyenne (James-Stein)
+\item Variance minimale : volatilité de 4,4\,\%, contre 6 à 15\,\% pour les secteurs pris isolément
+\end{itemize}
+\resizebox{\linewidth}{!}{\tab{poids2024.tex}}
+\end{columns}
+\end{frame}
+
+\begin{frame}{Neuf stratégies comparées}
+\small
+\begin{tabular}{ll}
+\toprule
+MKT / MKT 80/20 & TUNINDEX / 80\,\% TUNINDEX et 20\,\% SICAV (benchmarks) \\
+EW & 1/N \\
+MS-S & Markowitz Sharpe maximal \emph{statique} (poids 2024) \\
+MV-D / MS-D & Markowitz variance minimale / Sharpe maximal \emph{dynamiques} (250 séances glissantes) \\
+ERC & Parité de risque \\
+ML & Forêt aléatoire, règle de Grinold, puis Markowitz \\
+ML-TC & ML avec pénalité de coûts (ajoutée après diagnostic) \\
+\key{ADAPT} & \key{Changement de stratégie} : chaque mois, la meilleure sur 3 mois glissants (Sharpe) \\
+\bottomrule
+\end{tabular}
+\vspace{0.8em}
+
+ADAPT : variance minimale pour les décisions de 12/2024 à 12/2025, puis Sharpe maximal dynamique pour celles de 01/2026 à 05/2026, dans un marché plus volatil et très haussier.
+\end{frame}
+
+\begin{frame}{Machine learning : formulation}
+\begin{columns}[T]
+\column{0.52\textwidth}
+\textbf{Question posée}\\
+Le secteur $i$ fera-t-il mieux que la moyenne des secteurs sur les \key{21 séances} suivantes ?\\[0.4em]
+\textbf{Variables (13)}\\
+\small Momentum à 5, 21 et 63 jours ; force relative ; volatilité à 21 et 63 jours ; RSI ; écart à la moyenne mobile 50 ; drawdown ; amplitude intrajournalière ; illiquidité (séances à 0) ; régime de marché.\\[0.4em]
+\normalsize\textbf{Sélection (2024, validation purgée)}\\
+\small Logistique, forêt aléatoire, gradient boosting : la \key{forêt aléatoire} est retenue.
+\column{0.48\textwidth}
+\textbf{De la probabilité au poids (Grinold)}
+\[\alpha_i = IC\cdot\sigma_i\cdot z_i\cdot\sqrt{250/H}\]
+\[\max_w\;\alpha^\top w-\tfrac{\gamma}{2}w^\top\Sigma w\]
+\small
+\begin{itemize}
+\item IC mesuré hors échantillon et réestimé chaque mois
+\item Si IC $\le 0$, alors $\alpha=0$ et le portefeuille revient à la \key{variance minimale}
+\item Ré-entraînement mensuel, fenêtre croissante
+\end{itemize}
+\end{columns}
+\end{frame}
+
+\begin{frame}{Machine learning : pouvoir prédictif hors échantillon}
+\begin{columns}[c]
+\column{0.42\textwidth}
+\resizebox{\linewidth}{!}{\tab{ml_oos.tex}}
+\vspace{0.5em}
+\small
+\begin{itemize}
+\item Signal \key{modeste mais réel} : IC mensuel de 0,19, $t\approx2,4$
+\item Écart entre les 3 secteurs les mieux et les moins bien notés : environ 1,4\,\% par mois
+\end{itemize}
+\column{0.58\textwidth}
+\includegraphics[width=\textwidth]{fig_ic_mensuel.pdf}\\
+\includegraphics[width=0.75\textwidth]{fig_importance_variables.pdf}
+\end{columns}
+\end{frame}
+
+\begin{frame}{Valeur du fonds}
+\centering\includegraphics[width=0.92\textwidth]{fig_valeur_fonds.pdf}
+\end{frame}
+
+\begin{frame}{Indicateurs de performance}
+\centering\resizebox{0.95\textwidth}{!}{\tab{perf1.tex}}\\[0.8em]
+\resizebox{0.95\textwidth}{!}{\tab{perf2.tex}}
+\end{frame}
+
+\begin{frame}{A-t-on battu le marché ?}
+\begin{columns}[T]
+\column{0.55\textwidth}
+\begin{enumerate}
+\item \textbf{Rendement brut : non.} TUNINDEX +83,9\,\% ; meilleure stratégie (ADAPT) +71,6\,\%. C'est mécanique : 20\,\% en SICAV et un bêta d'environ 0,6 dans un marché à plus de 50\,\% par an.
+\item \textbf{À structure égale (80/20, +66,2\,\%) : oui} pour ADAPT, MS-D, ML-TC et MV-D, avec moins de volatilité.
+\item \textbf{Ajusté du risque : oui.} Sharpe de 5,39 (ADAPT), 5,26 (MV-D) et 5,23 (MS-D), contre 4,60. Alpha de Jensen de \key{8 à 9\,\% par an, $t\approx3$}.
+\item \textbf{Risque extrême : oui.} Max drawdown de $-2,1$ à $-2,5$\,\% contre $-3,2$\,\%.
+\end{enumerate}
+\column{0.45\textwidth}
+\includegraphics[width=\textwidth]{fig_rendement_risque.pdf}
+\end{columns}
+\end{frame}
+
+\begin{frame}{Le ML face aux coûts de transaction}
+\begin{columns}[c]
+\column{0.55\textwidth}
+\includegraphics[width=\textwidth]{fig_poids_ml.pdf}
+\column{0.45\textwidth}
+\small
+\begin{itemize}
+\item ML : rotation de \key{70\,\% par mois}, soit environ 3,4\,\% de frais par an.
+\item Sans frais : Sharpe de 4,96, supérieur au marché.
+\item Avec 0,8\,\% de frais : Sharpe de 3,49.
+\item ML-TC (pénalité de rotation) : +68,9\,\%, Sharpe de 4,86, mais variante conçue après coup.
+\end{itemize}
+\resizebox{\linewidth}{!}{\tab{sens.tex}}
+\end{columns}
+\end{frame}
+
+\begin{frame}{Limites}
+\begin{itemize}
+\item Les indices ne sont pas directement négociables : la réplication sectorielle coûte plus cher que dans la simulation.
+\item 18 mois de marché haussier, sans phase de baisse : la robustesse n'est pas démontrée.
+\item Des Sharpe de 4 à 5 reflètent un marché exceptionnel et l'autocorrélation des indices (Sharpe hebdomadaires reportés).
+\item Rendement des SICAV supposé à 7\,\%. Effet de $\pm0,3$ point par point de taux, donc faible.
+\item ML-TC a été conçu \emph{a posteriori}. Choisir $\gamma$ après coup serait du \emph{data snooping}.
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Conclusion et recommandations}
+\begin{enumerate}
+\item La \key{diversification sectorielle} (corrélation moyenne de 0,09) est le premier moteur de la performance ajustée du risque.
+\item Stratégie recommandée : \key{ADAPT}, Markowitz dynamique (variance minimale par défaut, Sharpe maximal lorsqu'il domine) avec rebalancement mensuel. Valeur finale de 1\,716\,090 TND, Sharpe de 5,39, alpha de 9,2\,\% ($t=3,3$), rotation de 9\,\% par mois.
+\item \key{Machine learning} : le signal est utile pour incliner l'allocation, pas pour la piloter seul. Il doit être combiné à une pénalité de rotation et validé sur une plus longue période.
+\item Prolongements : cours individuels et volumes, Black-Litterman, part de SICAV dynamique, tests sur les écarts de Sharpe.
+\end{enumerate}
+\end{frame}
+
+\end{document}

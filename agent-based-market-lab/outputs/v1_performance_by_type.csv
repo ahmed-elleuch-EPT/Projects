@@ -1,0 +1,5 @@
+agent_type,n_agents,avg_final_value,avg_return_pct,avg_sharpe,avg_max_drawdown_pct,avg_n_trades
+marketmaker,2,101637.534,1.635,1.024,1.428,1435.0
+meanrev,3,99385.87,-0.614,-0.613,1.046,130.0
+momentum,3,101656.112,1.656,0.579,3.779,252.0
+random,5,100124.967,0.126,-0.232,0.964,265.6

@@ -1,0 +1,9 @@
+,0
+AUC hors échantillon,0.5527106734530138
+Accuracy hors échantillon,0.5195086705202312
+IC (Spearman) quotidien poolé,0.14644152708632183
+IC mensuel moyen,0.193452380952381
+% mois IC > 0,0.6875
+Rdt rel. 21j top-3 prédits,0.007029503558579105
+Rdt rel. 21j bottom-3 prédits,-0.006656668189931307
+Nb observations,2768.0

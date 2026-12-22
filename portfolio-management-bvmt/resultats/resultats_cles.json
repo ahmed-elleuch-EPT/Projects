@@ -1,0 +1,1180 @@
+{
+ "table": {
+  "MKT": {
+   "Valeur finale (TND)": 1839398.3589433874,
+   "Rendement cumulé": 0.8393983589433873,
+   "Rendement annualisé": 0.5145961999440296,
+   "Volatilité": 0.07617297305350818,
+   "Sharpe": 4.604137518996016,
+   "Sortino": 8.823191434928384,
+   "Max drawdown": -0.03188022232931664,
+   "Calmar": 16.14154991230452,
+   "Bêta": 0.9999999999999999,
+   "Alpha de Jensen": 5.357252592215261e-17,
+   "t(alpha)": NaN,
+   "Treynor": 0.44459619994402966,
+   "Tracking error": 0.0,
+   "Ratio d'information": NaN,
+   "M²": 0.4207108431691295,
+   "VaR 95% (1j)": 0.004871267277902658,
+   "CVaR 95% (1j)": 0.008389173110661084,
+   "% mois > marché": 0.0,
+   "Autocorr. 1j": 0.30427730792649166,
+   "Volatilité (hebdo)": 0.09902632864123159,
+   "Sharpe (hebdo)": 4.489676695525932,
+   "Turnover moyen / mois": NaN
+  },
+  "MKT 80/20": {
+   "Valeur finale (TND)": 1662208.9153532742,
+   "Rendement cumulé": 0.6622089153532742,
+   "Rendement annualisé": 0.4136138618396792,
+   "Volatilité": 0.060938378442806536,
+   "Sharpe": 4.6041375189960165,
+   "Sortino": 8.823191434928383,
+   "Max drawdown": -0.025437519408579745,
+   "Calmar": 16.259991990420755,
+   "Bêta": 0.8000000000000006,
+   "Alpha de Jensen": -1.9516464211765357e-16,
+   "t(alpha)": NaN,
+   "Treynor": 0.42951732729959863,
+   "Tracking error": 0.01523459461070163,
+   "Ratio d'information": -4.604137518996017,
+   "M²": 0.42071084316912954,
+   "VaR 95% (1j)": 0.003842879578573966,
+   "CVaR 95% (1j)": 0.006657204244780707,
+   "% mois > marché": 0.0,
+   "Autocorr. 1j": 0.30427730792649166,
+   "Volatilité (hebdo)": 0.07908014202874594,
+   "Sharpe (hebdo)": 4.345134606798938,
+   "Turnover moyen / mois": NaN
+  },
+  "EW": {
+   "Valeur finale (TND)": 1571908.0131262352,
+   "Rendement cumulé": 0.5719080131262353,
+   "Rendement annualisé": 0.3608364878288892,
+   "Volatilité": 0.055622013487655844,
+   "Sharpe": 4.353698332307081,
+   "Sortino": 8.064376754010338,
+   "Max drawdown": -0.024642259605800687,
+   "Calmar": 14.642995147407253,
+   "Bêta": 0.5819223688710407,
+   "Alpha de Jensen": 0.03807498271502928,
+   "t(alpha)": 1.3162918173392983,
+   "Treynor": 0.49978571607949523,
+   "Tracking error": 0.046293935746527126,
+   "Ratio d'information": -2.344786073119815,
+   "M²": 0.4016341457499308,
+   "VaR 95% (1j)": 0.0039394930249916586,
+   "CVaR 95% (1j)": 0.006057352860774508,
+   "% mois > marché": 0.2777777777777778,
+   "Autocorr. 1j": 0.2901659758150328,
+   "Volatilité (hebdo)": 0.06739661709795808,
+   "Sharpe (hebdo)": 4.315298012749971,
+   "Turnover moyen / mois": 0.023989726719440548
+  },
+  "MS-S": {
+   "Valeur finale (TND)": 1654567.9370175502,
+   "Rendement cumulé": 0.6545679370175503,
+   "Rendement annualisé": 0.4091840339230546,
+   "Volatilité": 0.06147979422582325,
+   "Sharpe": 4.513012463054476,
+   "Sortino": 8.34661079004403,
+   "Max drawdown": -0.03201767254729637,
+   "Calmar": 12.779943117933062,
+   "Bêta": 0.6351683644102535,
+   "Alpha de Jensen": 0.054698644930488,
+   "t(alpha)": 1.6749932613688354,
+   "Treynor": 0.5340064980062146,
+   "Tracking error": 0.04702323252007252,
+   "Ratio d'information": -1.5577781806194646,
+   "M²": 0.4137695767383952,
+   "VaR 95% (1j)": 0.00448139157194497,
+   "CVaR 95% (1j)": 0.007091771924728704,
+   "% mois > marché": 0.3333333333333333,
+   "Autocorr. 1j": 0.32191384513229937,
+   "Volatilité (hebdo)": 0.07882695713095494,
+   "Sharpe (hebdo)": 4.302893911781592,
+   "Turnover moyen / mois": 0.022277531102550506
+  },
+  "MV-D": {
+   "Valeur finale (TND)": 1676201.0640559273,
+   "Rendement cumulé": 0.6762010640559273,
+   "Rendement annualisé": 0.4217089682947175,
+   "Volatilité": 0.05434178753044696,
+   "Sharpe": 5.261321332996905,
+   "Sortino": 10.049426902091835,
+   "Max drawdown": -0.022525673466973983,
+   "Calmar": 18.72125905194382,
+   "Bêta": 0.5850051015845498,
+   "Alpha de Jensen": 0.08074197357216607,
+   "t(alpha)": 3.0155670362338163,
+   "Treynor": 0.6012066686975475,
+   "Tracking error": 0.04434609294950026,
+   "Ratio d'information": -1.4612614742813321,
+   "M²": 0.470770488124221,
+   "VaR 95% (1j)": 0.0037820029282394805,
+   "CVaR 95% (1j)": 0.005859215385406534,
+   "% mois > marché": 0.3333333333333333,
+   "Autocorr. 1j": 0.3179335099941847,
+   "Volatilité (hebdo)": 0.06982673466511455,
+   "Sharpe (hebdo)": 5.036881217222827,
+   "Turnover moyen / mois": 0.08622253187334127
+  },
+  "MS-D": {
+   "Valeur finale (TND)": 1706654.7436029948,
+   "Rendement cumulé": 0.7066547436029949,
+   "Rendement annualisé": 0.43925378044261687,
+   "Volatilité": 0.05701939967850764,
+   "Sharpe": 5.232270306804934,
+   "Sortino": 9.875912231772485,
+   "Max drawdown": -0.025192728365238337,
+   "Calmar": 17.435736775883,
+   "Bêta": 0.5982489090703458,
+   "Alpha de Jensen": 0.08852853252462543,
+   "t(alpha)": 3.0005206099298896,
+   "Treynor": 0.6172243272727769,
+   "Tracking error": 0.04594636396025825,
+   "Ratio d'information": -1.139805782340668,
+   "M²": 0.4685575850889232,
+   "VaR 95% (1j)": 0.003998938272049102,
+   "CVaR 95% (1j)": 0.006286959545793742,
+   "% mois > marché": 0.3888888888888889,
+   "Autocorr. 1j": 0.3148568941877444,
+   "Volatilité (hebdo)": 0.07399389066110693,
+   "Sharpe (hebdo)": 4.990327946584191,
+   "Turnover moyen / mois": 0.1060654327486296
+  },
+  "ERC": {
+   "Valeur finale (TND)": 1610852.6041773222,
+   "Rendement cumulé": 0.6108526041773221,
+   "Rendement annualisé": 0.38371353059659086,
+   "Volatilité": 0.05454242604354837,
+   "Sharpe": 4.7448355408939875,
+   "Sortino": 8.897127036461207,
+   "Max drawdown": -0.023547587849588436,
+   "Calmar": 16.29523724670157,
+   "Bêta": 0.5809566473127032,
+   "Alpha de Jensen": 0.05504704595426139,
+   "t(alpha)": 2.0055013368510246,
+   "Treynor": 0.5399947346290243,
+   "Tracking error": 0.045115442985145277,
+   "Ratio d'information": -2.0373511930578556,
+   "M²": 0.43142822979984563,
+   "VaR 95% (1j)": 0.003929335303133097,
+   "CVaR 95% (1j)": 0.005938291024352849,
+   "% mois > marché": 0.2777777777777778,
+   "Autocorr. 1j": 0.30642077763032205,
+   "Volatilité (hebdo)": 0.06786601144445557,
+   "Sharpe (hebdo)": 4.622542623612813,
+   "Turnover moyen / mois": 0.04313273806395073
+  },
+  "ML": {
+   "Valeur finale (TND)": 1615710.2337533138,
+   "Rendement cumulé": 0.6157102337533138,
+   "Rendement annualisé": 0.38655458919316543,
+   "Volatilité": 0.06134237206646534,
+   "Sharpe": 4.258716164720052,
+   "Sortino": 7.929669378065751,
+   "Max drawdown": -0.021475391680328193,
+   "Calmar": 17.99988540126398,
+   "Bêta": 0.5778192829347819,
+   "Alpha de Jensen": 0.058592263584288574,
+   "t(alpha)": 1.5928778083497115,
+   "Treynor": 0.5478435880252455,
+   "Tracking error": 0.05347729951455222,
+   "Ratio d'information": -1.6730667494355236,
+   "M²": 0.3943990716577602,
+   "VaR 95% (1j)": 0.00461604823234435,
+   "CVaR 95% (1j)": 0.006502264350808473,
+   "% mois > marché": 0.2222222222222222,
+   "Autocorr. 1j": 0.22558295890432395,
+   "Volatilité (hebdo)": 0.07357221916524664,
+   "Sharpe (hebdo)": 4.302637500741537,
+   "Turnover moyen / mois": 0.705787709512247
+  },
+  "ML-TC": {
+   "Valeur finale (TND)": 1689067.9478547592,
+   "Rendement cumulé": 0.6890679478547592,
+   "Rendement annualisé": 0.42913406264421217,
+   "Volatilité": 0.0599201736259294,
+   "Sharpe": 4.863855497733048,
+   "Sortino": 9.290479962164879,
+   "Max drawdown": -0.021970292271356273,
+   "Calmar": 19.53246945211079,
+   "Bêta": 0.614047368998541,
+   "Alpha de Jensen": 0.07608999538833155,
+   "t(alpha)": 2.359956892930061,
+   "Treynor": 0.5848637756235798,
+   "Tracking error": 0.04761247873388569,
+   "Ratio d'information": -1.2447950375529042,
+   "M²": 0.44049433376497704,
+   "VaR 95% (1j)": 0.004367024321305679,
+   "CVaR 95% (1j)": 0.006279712620030675,
+   "% mois > marché": 0.2777777777777778,
+   "Autocorr. 1j": 0.3134394631195748,
+   "Volatilité (hebdo)": 0.07708898560743391,
+   "Sharpe (hebdo)": 4.6586948811735285,
+   "Turnover moyen / mois": 0.058580287815933677
+  },
+  "ADAPT": {
+   "Valeur finale (TND)": 1716089.9036926196,
+   "Rendement cumulé": 0.7160899036926196,
+   "Rendement annualisé": 0.44466921069525833,
+   "Volatilité": 0.056048683526507645,
+   "Sharpe": 5.389017367585228,
+   "Sortino": 10.244542376347749,
+   "Max drawdown": -0.025192728365238337,
+   "Calmar": 17.65069682999583,
+   "Bêta": 0.5987936446484771,
+   "Alpha de Jensen": 0.09204390495565423,
+   "t(alpha)": 3.2823470382864333,
+   "Treynor": 0.6257067255869233,
+   "Tracking error": 0.04466530962905477,
+   "Ratio d'information": -1.0895147625448496,
+   "M²": 0.48049747472595716,
+   "VaR 95% (1j)": 0.0037787395613060435,
+   "CVaR 95% (1j)": 0.006147602610042237,
+   "% mois > marché": 0.3333333333333333,
+   "Autocorr. 1j": 0.3189388412626519,
+   "Volatilité (hebdo)": 0.07319430627160088,
+   "Sharpe (hebdo)": 5.118829998948,
+   "Turnover moyen / mois": 0.09217490288233729
+  }
+ },
+ "sub25": {
+  "MKT": {
+   "Rendement": 0.3512503731021288,
+   "Volatilité": 0.05555589419534463,
+   "Sharpe": 4.2531549940152305,
+   "Max DD": -0.026608034622114918
+  },
+  "MKT 80/20": {
+   "Rendement": 0.2898980430151541,
+   "Volatilité": 0.044444715356275706,
+   "Sharpe": 4.2531549940152305,
+   "Max DD": -0.020585092437200414
+  },
+  "EW": {
+   "Rendement": 0.2854256220654181,
+   "Volatilité": 0.04192315579816903,
+   "Sharpe": 4.423138349833124,
+   "Max DD": -0.014698219832868675
+  },
+  "MS-S": {
+   "Rendement": 0.32081999075973733,
+   "Volatilité": 0.04436702247864327,
+   "Sharpe": 4.797206465266192,
+   "Max DD": -0.016229712247699646
+  },
+  "MV-D": {
+   "Rendement": 0.3362141740820268,
+   "Volatilité": 0.040727275226187104,
+   "Sharpe": 5.508124840725285,
+   "Max DD": -0.014857199214523553
+  },
+  "MS-D": {
+   "Rendement": 0.32064383638727123,
+   "Volatilité": 0.04227563902452481,
+   "Sharpe": 5.02921946116712,
+   "Max DD": -0.01518754743671702
+  },
+  "ERC": {
+   "Rendement": 0.305030078339221,
+   "Volatilité": 0.04079207091446538,
+   "Sharpe": 4.917575724035169,
+   "Max DD": -0.014363139407252312
+  },
+  "ML": {
+   "Rendement": 0.28950235767432253,
+   "Volatilité": 0.0497130688169997,
+   "Sharpe": 3.8012022632773346,
+   "Max DD": -0.021475391680328193
+  },
+  "ML-TC": {
+   "Rendement": 0.3042022540305873,
+   "Volatilité": 0.04675544428149731,
+   "Sharpe": 4.282262965895202,
+   "Max DD": -0.020143146594821304
+  },
+  "ADAPT": {
+   "Rendement": 0.3362141740820268,
+   "Volatilité": 0.040727275226187104,
+   "Sharpe": 5.508124840725285,
+   "Max DD": -0.014857199214523553
+  }
+ },
+ "sub26": {
+  "MKT": {
+   "Rendement": 0.361256504019009,
+   "Volatilité": 0.1061224478966215,
+   "Sharpe": 5.579995645251533,
+   "Max DD": -0.03188022232931664
+  },
+  "MKT 80/20": {
+   "Rendement": 0.28863589208015195,
+   "Volatilité": 0.08489795831729723,
+   "Sharpe": 5.579995645251531,
+   "Max DD": -0.025437519408579745
+  },
+  "EW": {
+   "Rendement": 0.22286967533796287,
+   "Volatilité": 0.07659930052881678,
+   "Sharpe": 4.724200206274812,
+   "Max DD": -0.024642259605800798
+  },
+  "MS-S": {
+   "Rendement": 0.25268238563367107,
+   "Volatilité": 0.08683843293960447,
+   "Sharpe": 4.765412979632633,
+   "Max DD": -0.03201767254729615
+  },
+  "MV-D": {
+   "Rendement": 0.2544404157420881,
+   "Volatilité": 0.07497590677669896,
+   "Sharpe": 5.546462805036468,
+   "Max DD": -0.022525673466973872
+  },
+  "MS-D": {
+   "Rendement": 0.29228993963405525,
+   "Volatilité": 0.07866106035862272,
+   "Sharpe": 6.092472557522293,
+   "Max DD": -0.025192728365238448
+  },
+  "ERC": {
+   "Rendement": 0.2343413618690635,
+   "Volatilité": 0.07542715114438217,
+   "Sharpe": 5.059183984889394,
+   "Max DD": -0.023547587849588325
+  },
+  "ML": {
+   "Rendement": 0.25297191132502017,
+   "Volatilité": 0.07996433710319925,
+   "Sharpe": 5.174086282651645,
+   "Max DD": -0.020283762914937165
+  },
+  "ML-TC": {
+   "Rendement": 0.295096632930022,
+   "Volatilité": 0.07985948643411907,
+   "Sharpe": 6.05990723792428,
+   "Max DD": -0.021970292271356384
+  },
+  "ADAPT": {
+   "Rendement": 0.2842925460445478,
+   "Volatilité": 0.07843024004696329,
+   "Sharpe": 5.942122980955079,
+   "Max DD": -0.025192728365238226
+  }
+ },
+ "best_model": "Forêt aléatoire",
+ "ic_2024": 0.09314657713802592,
+ "cv": {
+  "AUC | mean": {
+   "Forêt aléatoire": 0.53,
+   "Gradient boosting": 0.5256,
+   "Logistique (L2)": 0.5274
+  },
+  "AUC | std": {
+   "Forêt aléatoire": 0.1339,
+   "Gradient boosting": 0.1455,
+   "Logistique (L2)": 0.0613
+  },
+  "Accuracy | mean": {
+   "Forêt aléatoire": 0.5258,
+   "Gradient boosting": 0.5174,
+   "Logistique (L2)": 0.5381
+  },
+  "Accuracy | std": {
+   "Forêt aléatoire": 0.112,
+   "Gradient boosting": 0.1121,
+   "Logistique (L2)": 0.0264
+  },
+  "IC | mean": {
+   "Forêt aléatoire": 0.0931,
+   "Gradient boosting": 0.0739,
+   "Logistique (L2)": 0.056
+  },
+  "IC | std": {
+   "Forêt aléatoire": 0.3438,
+   "Gradient boosting": 0.3775,
+   "Logistique (L2)": 0.1754
+  }
+ },
+ "ml_oos": {
+  "AUC hors échantillon": 0.5527106734530138,
+  "Accuracy hors échantillon": 0.5195086705202312,
+  "IC (Spearman) quotidien poolé": 0.14644152708632183,
+  "IC mensuel moyen": 0.193452380952381,
+  "% mois IC > 0": 0.6875,
+  "Rdt rel. 21j top-3 prédits": 0.007029503558579105,
+  "Rdt rel. 21j bottom-3 prédits": -0.006656668189931307,
+  "Nb observations": 2768.0
+ },
+ "cmp": {
+  "Logistique (L2)": {
+   "AUC OOS": 0.5061459482499248,
+   "IC OOS": 0.019733293049828123
+  },
+  "Forêt aléatoire": {
+   "AUC OOS": 0.5527106734530138,
+   "IC OOS": 0.14644152708632183
+  },
+  "Gradient boosting": {
+   "AUC OOS": 0.5508821937786247,
+   "IC OOS": 0.13013162495111208
+  }
+ },
+ "sens": {
+  "ML, γ = 0.5": {
+   "Rendement cumulé": 0.6156968680252772,
+   "Sharpe": 4.256568263269069,
+   "Alpha de Jensen": 0.05822934028797234,
+   "Max drawdown": -0.021426885455327893
+  },
+  "ML, γ = 1": {
+   "Rendement cumulé": 0.6157102335662201,
+   "Sharpe": 4.2587161646361,
+   "Alpha de Jensen": 0.058592263538407074,
+   "Max drawdown": -0.021475391680766842
+  },
+  "ML, γ = 2": {
+   "Rendement cumulé": 0.6209896501088965,
+   "Sharpe": 4.327850748103124,
+   "Alpha de Jensen": 0.06228670966972112,
+   "Max drawdown": -0.021257778767953983
+  },
+  "ML, γ = 5": {
+   "Rendement cumulé": 0.6447358067428925,
+   "Sharpe": 4.568122797133793,
+   "Alpha de Jensen": 0.07132495388508168,
+   "Max drawdown": -0.02115254212609141
+  },
+  "ML, coûts = 0.0%": {
+   "Rendement cumulé": 0.7007407026169561,
+   "Sharpe": 4.960494506608625,
+   "Alpha de Jensen": 0.0969382486619725,
+   "Max drawdown": -0.01948110577374007
+  },
+  "ML, coûts = 0.8%": {
+   "Rendement cumulé": 0.5346356053806314,
+   "Sharpe": 3.487306064043042,
+   "Alpha de Jensen": 0.02024627870566756,
+   "Max drawdown": -0.023927716982740876
+  }
+ },
+ "choice": {
+  "2024-12-31 00:00:00": "MV-D",
+  "2025-01-31 00:00:00": "MV-D",
+  "2025-02-28 00:00:00": "MV-D",
+  "2025-03-28 00:00:00": "MV-D",
+  "2025-04-30 00:00:00": "MV-D",
+  "2025-05-30 00:00:00": "MV-D",
+  "2025-06-30 00:00:00": "MV-D",
+  "2025-07-31 00:00:00": "MV-D",
+  "2025-08-29 00:00:00": "MV-D",
+  "2025-09-30 00:00:00": "MV-D",
+  "2025-10-31 00:00:00": "MV-D",
+  "2025-11-28 00:00:00": "MV-D",
+  "2025-12-31 00:00:00": "MV-D",
+  "2026-01-30 00:00:00": "MS-D",
+  "2026-02-27 00:00:00": "MS-D",
+  "2026-03-31 00:00:00": "MS-D",
+  "2026-04-30 00:00:00": "MS-D",
+  "2026-05-29 00:00:00": "MS-D"
+ },
+ "w_2024": {
+  "Min-Variance": {
+   "Banques": 0.23562621987957078,
+   "Assurances": 0.13165662402076986,
+   "Serv. financiers": 0.15127444366926654,
+   "Agroalim. & boissons": 0.08409549361117774,
+   "Prod. ménagers & soins": 0.05421366944176052,
+   "Distribution": 0.2043270416811518,
+   "Bâtiment & mat. constr.": 0.06339616362062812,
+   "Matériaux de base": 0.0754103440756747
+  },
+  "Max-Sharpe (tangent)": {
+   "Banques": 0.21144668292754912,
+   "Assurances": 0.06803057220623905,
+   "Serv. financiers": 0.2999999999999999,
+   "Agroalim. & boissons": 0.06015366091894068,
+   "Prod. ménagers & soins": 0.09467675600453991,
+   "Distribution": 0.05666356251415935,
+   "Bâtiment & mat. constr.": 0.04764397716115792,
+   "Matériaux de base": 0.1613847882057942
+  },
+  "1/N": {
+   "Banques": 0.125,
+   "Assurances": 0.125,
+   "Serv. financiers": 0.125,
+   "Agroalim. & boissons": 0.125,
+   "Prod. ménagers & soins": 0.125,
+   "Distribution": 0.125,
+   "Bâtiment & mat. constr.": 0.125,
+   "Matériaux de base": 0.125
+  }
+ },
+ "prof24": {
+  "Banques": {
+   "Rendement": 0.1447063308761658,
+   "Volatilité": 0.06392597453365864,
+   "Sharpe": 1.0879492392556285,
+   "Max DD": -0.05032145440895863,
+   "Corr. TUNINDEX": 0.8693717965723574,
+   "Corr. moy. secteurs": 0.1308948106709474,
+   "% séances à 0": 0.0
+  },
+  "Assurances": {
+   "Rendement": 0.09432350497690623,
+   "Volatilité": 0.10078721143024241,
+   "Sharpe": 0.27341535173017295,
+   "Max DD": -0.060456870695720366,
+   "Corr. TUNINDEX": 0.2816505473518675,
+   "Corr. moy. secteurs": 0.08179939431845061,
+   "% séances à 0": 0.1
+  },
+  "Serv. financiers": {
+   "Rendement": 0.36878149370118174,
+   "Volatilité": 0.10108971964027556,
+   "Sharpe": 2.488190278458725,
+   "Max DD": -0.03260977888854699,
+   "Corr. TUNINDEX": 0.13217772092360897,
+   "Corr. moy. secteurs": 0.05614649585875956,
+   "% séances à 0": 0.004
+  },
+  "Agroalim. & boissons": {
+   "Rendement": 0.13192999249378623,
+   "Volatilité": 0.12281191892884054,
+   "Sharpe": 0.5191474588589998,
+   "Max DD": -0.08880795774588646,
+   "Corr. TUNINDEX": 0.5910288606665941,
+   "Corr. moy. secteurs": 0.09016402811694506,
+   "% séances à 0": 0.0
+  },
+  "Prod. ménagers & soins": {
+   "Rendement": 0.22562102910756554,
+   "Volatilité": 0.12696182694805336,
+   "Sharpe": 1.1330989661068542,
+   "Max DD": -0.0647466245055911,
+   "Corr. TUNINDEX": 0.36475835371820814,
+   "Corr. moy. secteurs": 0.11761788561249505,
+   "% séances à 0": 0.0
+  },
+  "Distribution": {
+   "Rendement": 0.04428181498041539,
+   "Volatilité": 0.0871532038061501,
+   "Sharpe": -0.23584143909786387,
+   "Max DD": -0.052097339087153416,
+   "Corr. TUNINDEX": 0.09466298984563476,
+   "Corr. moy. secteurs": 0.04707373150995085,
+   "% séances à 0": 0.0
+  },
+  "Bâtiment & mat. constr.": {
+   "Rendement": 0.14438980714697291,
+   "Volatilité": 0.1467794244654045,
+   "Sharpe": 0.5307476268043112,
+   "Max DD": -0.1428912276980988,
+   "Corr. TUNINDEX": 0.2717045934646463,
+   "Corr. moy. secteurs": 0.08420113050378121,
+   "% séances à 0": 0.008
+  },
+  "Matériaux de base": {
+   "Rendement": 0.3011485266991132,
+   "Volatilité": 0.12151326545120826,
+   "Sharpe": 1.6710388568975163,
+   "Max DD": -0.06614409391917808,
+   "Corr. TUNINDEX": 0.25349563201779823,
+   "Corr. moy. secteurs": 0.10365632786055652,
+   "% séances à 0": 0.008
+  },
+  "TUNINDEX": {
+   "Rendement": 0.14528860586318748,
+   "Volatilité": 0.05151714501468974,
+   "Sharpe": 1.3460910946627747,
+   "Max DD": -0.03515674975834626,
+   "Corr. TUNINDEX": 1.0,
+   "Corr. moy. secteurs": NaN,
+   "% séances à 0": 0.0
+  }
+ },
+ "avg_corr": 0.08894422555648578,
+ "ml_weights": {
+  "2024-12-31 00:00:00": {
+   "BANQUES": 0.3,
+   "ASSURANCES": 0.3,
+   "SERVICES FINANCIER": 0.0,
+   "AGROALIMENT BOISSO": 0.0,
+   "PROD MENAGER SOIN": 0.0,
+   "DISTRIBUTION": 0.3,
+   "BATIM MATE CONSTRU": 0.1,
+   "MATERIAUX DE BASE": 0.0
+  },
+  "2025-01-31 00:00:00": {
+   "BANQUES": 0.1,
+   "ASSURANCES": 0.0,
+   "SERVICES FINANCIER": 0.3,
+   "AGROALIMENT BOISSO": 0.0,
+   "PROD MENAGER SOIN": 0.0,
+   "DISTRIBUTION": 0.0,
+   "BATIM MATE CONSTRU": 0.3,
+   "MATERIAUX DE BASE": 0.3
+  },
+  "2025-02-28 00:00:00": {
+   "BANQUES": 0.0,
+   "ASSURANCES": 0.0,
+   "SERVICES FINANCIER": 0.3,
+   "AGROALIMENT BOISSO": 0.3,
+   "PROD MENAGER SOIN": 0.0,
+   "DISTRIBUTION": 0.2026,
+   "BATIM MATE CONSTRU": 0.0,
+   "MATERIAUX DE BASE": 0.1974
+  },
+  "2025-03-28 00:00:00": {
+   "BANQUES": 0.3,
+   "ASSURANCES": 0.1,
+   "SERVICES FINANCIER": 0.3,
+   "AGROALIMENT BOISSO": 0.0,
+   "PROD MENAGER SOIN": 0.0,
+   "DISTRIBUTION": 0.3,
+   "BATIM MATE CONSTRU": 0.0,
+   "MATERIAUX DE BASE": 0.0
+  },
+  "2025-04-30 00:00:00": {
+   "BANQUES": 0.0,
+   "ASSURANCES": 0.1,
+   "SERVICES FINANCIER": 0.3,
+   "AGROALIMENT BOISSO": 0.3,
+   "PROD MENAGER SOIN": 0.0,
+   "DISTRIBUTION": 0.0,
+   "BATIM MATE CONSTRU": 0.0,
+   "MATERIAUX DE BASE": 0.3
+  },
+  "2025-05-30 00:00:00": {
+   "BANQUES": 0.0,
+   "ASSURANCES": 0.1,
+   "SERVICES FINANCIER": 0.3,
+   "AGROALIMENT BOISSO": 0.3,
+   "PROD MENAGER SOIN": 0.0,
+   "DISTRIBUTION": 0.0,
+   "BATIM MATE CONSTRU": 0.0,
+   "MATERIAUX DE BASE": 0.3
+  },
+  "2025-06-30 00:00:00": {
+   "BANQUES": 0.3,
+   "ASSURANCES": 0.3,
+   "SERVICES FINANCIER": 0.0,
+   "AGROALIMENT BOISSO": 0.0,
+   "PROD MENAGER SOIN": 0.1,
+   "DISTRIBUTION": 0.3,
+   "BATIM MATE CONSTRU": 0.0,
+   "MATERIAUX DE BASE": 0.0
+  },
+  "2025-07-31 00:00:00": {
+   "BANQUES": 0.1,
+   "ASSURANCES": 0.0,
+   "SERVICES FINANCIER": 0.3,
+   "AGROALIMENT BOISSO": 0.3,
+   "PROD MENAGER SOIN": 0.0,
+   "DISTRIBUTION": 0.3,
+   "BATIM MATE CONSTRU": 0.0,
+   "MATERIAUX DE BASE": 0.0
+  },
+  "2025-08-29 00:00:00": {
+   "BANQUES": 0.3,
+   "ASSURANCES": 0.1,
+   "SERVICES FINANCIER": 0.0,
+   "AGROALIMENT BOISSO": 0.0,
+   "PROD MENAGER SOIN": 0.3,
+   "DISTRIBUTION": 0.0,
+   "BATIM MATE CONSTRU": 0.3,
+   "MATERIAUX DE BASE": 0.0
+  },
+  "2025-09-30 00:00:00": {
+   "BANQUES": 0.3,
+   "ASSURANCES": 0.3,
+   "SERVICES FINANCIER": 0.0,
+   "AGROALIMENT BOISSO": 0.0,
+   "PROD MENAGER SOIN": 0.2039,
+   "DISTRIBUTION": 0.1961,
+   "BATIM MATE CONSTRU": 0.0,
+   "MATERIAUX DE BASE": 0.0
+  },
+  "2025-10-31 00:00:00": {
+   "BANQUES": 0.3,
+   "ASSURANCES": 0.3,
+   "SERVICES FINANCIER": 0.0,
+   "AGROALIMENT BOISSO": 0.0,
+   "PROD MENAGER SOIN": 0.3,
+   "DISTRIBUTION": 0.1,
+   "BATIM MATE CONSTRU": 0.0,
+   "MATERIAUX DE BASE": 0.0
+  },
+  "2025-11-28 00:00:00": {
+   "BANQUES": 0.3,
+   "ASSURANCES": 0.0,
+   "SERVICES FINANCIER": 0.2011,
+   "AGROALIMENT BOISSO": 0.0,
+   "PROD MENAGER SOIN": 0.3,
+   "DISTRIBUTION": 0.1989,
+   "BATIM MATE CONSTRU": 0.0,
+   "MATERIAUX DE BASE": 0.0
+  },
+  "2025-12-31 00:00:00": {
+   "BANQUES": 0.0348,
+   "ASSURANCES": 0.0,
+   "SERVICES FINANCIER": 0.3,
+   "AGROALIMENT BOISSO": 0.3,
+   "PROD MENAGER SOIN": 0.3,
+   "DISTRIBUTION": 0.0652,
+   "BATIM MATE CONSTRU": 0.0,
+   "MATERIAUX DE BASE": 0.0
+  },
+  "2026-01-30 00:00:00": {
+   "BANQUES": 0.1826,
+   "ASSURANCES": 0.0,
+   "SERVICES FINANCIER": 0.3,
+   "AGROALIMENT BOISSO": 0.3,
+   "PROD MENAGER SOIN": 0.0,
+   "DISTRIBUTION": 0.2174,
+   "BATIM MATE CONSTRU": 0.0,
+   "MATERIAUX DE BASE": 0.0
+  },
+  "2026-02-27 00:00:00": {
+   "BANQUES": 0.3,
+   "ASSURANCES": 0.0,
+   "SERVICES FINANCIER": 0.3,
+   "AGROALIMENT BOISSO": 0.3,
+   "PROD MENAGER SOIN": 0.0,
+   "DISTRIBUTION": 0.1,
+   "BATIM MATE CONSTRU": 0.0,
+   "MATERIAUX DE BASE": 0.0
+  },
+  "2026-03-31 00:00:00": {
+   "BANQUES": 0.3,
+   "ASSURANCES": 0.0,
+   "SERVICES FINANCIER": 0.0,
+   "AGROALIMENT BOISSO": 0.3,
+   "PROD MENAGER SOIN": 0.0,
+   "DISTRIBUTION": 0.1,
+   "BATIM MATE CONSTRU": 0.0,
+   "MATERIAUX DE BASE": 0.3
+  },
+  "2026-04-30 00:00:00": {
+   "BANQUES": 0.3,
+   "ASSURANCES": 0.3,
+   "SERVICES FINANCIER": 0.0,
+   "AGROALIMENT BOISSO": 0.3,
+   "PROD MENAGER SOIN": 0.0,
+   "DISTRIBUTION": 0.1,
+   "BATIM MATE CONSTRU": 0.0,
+   "MATERIAUX DE BASE": 0.0
+  },
+  "2026-05-29 00:00:00": {
+   "BANQUES": 0.0,
+   "ASSURANCES": 0.3,
+   "SERVICES FINANCIER": 0.3,
+   "AGROALIMENT BOISSO": 0.3,
+   "PROD MENAGER SOIN": 0.0,
+   "DISTRIBUTION": 0.0,
+   "BATIM MATE CONSTRU": 0.1,
+   "MATERIAUX DE BASE": 0.0
+  }
+ },
+ "mltc_weights": {
+  "2024-12-31 00:00:00": {
+   "BANQUES": 0.3,
+   "ASSURANCES": 0.3,
+   "SERVICES FINANCIER": 0.0,
+   "AGROALIMENT BOISSO": 0.0,
+   "PROD MENAGER SOIN": 0.0,
+   "DISTRIBUTION": 0.3,
+   "BATIM MATE CONSTRU": 0.1,
+   "MATERIAUX DE BASE": 0.0
+  },
+  "2025-01-31 00:00:00": {
+   "BANQUES": 0.3,
+   "ASSURANCES": 0.2998,
+   "SERVICES FINANCIER": 0.0001,
+   "AGROALIMENT BOISSO": 0.0,
+   "PROD MENAGER SOIN": 0.0,
+   "DISTRIBUTION": 0.2999,
+   "BATIM MATE CONSTRU": 0.1001,
+   "MATERIAUX DE BASE": 0.0001
+  },
+  "2025-02-28 00:00:00": {
+   "BANQUES": 0.2999,
+   "ASSURANCES": 0.2996,
+   "SERVICES FINANCIER": 0.0002,
+   "AGROALIMENT BOISSO": 0.0002,
+   "PROD MENAGER SOIN": 0.0,
+   "DISTRIBUTION": 0.2999,
+   "BATIM MATE CONSTRU": 0.1,
+   "MATERIAUX DE BASE": 0.0002
+  },
+  "2025-03-28 00:00:00": {
+   "BANQUES": 0.2999,
+   "ASSURANCES": 0.2996,
+   "SERVICES FINANCIER": 0.0003,
+   "AGROALIMENT BOISSO": 0.0002,
+   "PROD MENAGER SOIN": 0.0,
+   "DISTRIBUTION": 0.2999,
+   "BATIM MATE CONSTRU": 0.0999,
+   "MATERIAUX DE BASE": 0.0002
+  },
+  "2025-04-30 00:00:00": {
+   "BANQUES": 0.2998,
+   "ASSURANCES": 0.2997,
+   "SERVICES FINANCIER": 0.0003,
+   "AGROALIMENT BOISSO": 0.0003,
+   "PROD MENAGER SOIN": 0.0,
+   "DISTRIBUTION": 0.2999,
+   "BATIM MATE CONSTRU": 0.0996,
+   "MATERIAUX DE BASE": 0.0003
+  },
+  "2025-05-30 00:00:00": {
+   "BANQUES": 0.2998,
+   "ASSURANCES": 0.2997,
+   "SERVICES FINANCIER": 0.0005,
+   "AGROALIMENT BOISSO": 0.0003,
+   "PROD MENAGER SOIN": 0.0,
+   "DISTRIBUTION": 0.2999,
+   "BATIM MATE CONSTRU": 0.0994,
+   "MATERIAUX DE BASE": 0.0003
+  },
+  "2025-06-30 00:00:00": {
+   "BANQUES": 0.2998,
+   "ASSURANCES": 0.2997,
+   "SERVICES FINANCIER": 0.0006,
+   "AGROALIMENT BOISSO": 0.0003,
+   "PROD MENAGER SOIN": 0.0002,
+   "DISTRIBUTION": 0.2999,
+   "BATIM MATE CONSTRU": 0.0989,
+   "MATERIAUX DE BASE": 0.0005
+  },
+  "2025-07-31 00:00:00": {
+   "BANQUES": 0.2998,
+   "ASSURANCES": 0.2997,
+   "SERVICES FINANCIER": 0.0006,
+   "AGROALIMENT BOISSO": 0.0006,
+   "PROD MENAGER SOIN": 0.0002,
+   "DISTRIBUTION": 0.2999,
+   "BATIM MATE CONSTRU": 0.0987,
+   "MATERIAUX DE BASE": 0.0004
+  },
+  "2025-08-29 00:00:00": {
+   "BANQUES": 0.2998,
+   "ASSURANCES": 0.2998,
+   "SERVICES FINANCIER": 0.0008,
+   "AGROALIMENT BOISSO": 0.0004,
+   "PROD MENAGER SOIN": 0.0004,
+   "DISTRIBUTION": 0.2999,
+   "BATIM MATE CONSTRU": 0.0987,
+   "MATERIAUX DE BASE": 0.0003
+  },
+  "2025-09-30 00:00:00": {
+   "BANQUES": 0.2998,
+   "ASSURANCES": 0.2998,
+   "SERVICES FINANCIER": 0.0008,
+   "AGROALIMENT BOISSO": 0.0004,
+   "PROD MENAGER SOIN": 0.0005,
+   "DISTRIBUTION": 0.2999,
+   "BATIM MATE CONSTRU": 0.0986,
+   "MATERIAUX DE BASE": 0.0003
+  },
+  "2025-10-31 00:00:00": {
+   "BANQUES": 0.2999,
+   "ASSURANCES": 0.2998,
+   "SERVICES FINANCIER": 0.0005,
+   "AGROALIMENT BOISSO": 0.0002,
+   "PROD MENAGER SOIN": 0.0009,
+   "DISTRIBUTION": 0.2999,
+   "BATIM MATE CONSTRU": 0.0986,
+   "MATERIAUX DE BASE": 0.0002
+  },
+  "2025-11-28 00:00:00": {
+   "BANQUES": 0.2999,
+   "ASSURANCES": 0.2997,
+   "SERVICES FINANCIER": 0.0004,
+   "AGROALIMENT BOISSO": 0.0002,
+   "PROD MENAGER SOIN": 0.002,
+   "DISTRIBUTION": 0.2998,
+   "BATIM MATE CONSTRU": 0.0978,
+   "MATERIAUX DE BASE": 0.0001
+  },
+  "2025-12-31 00:00:00": {
+   "BANQUES": 0.3,
+   "ASSURANCES": 0.0,
+   "SERVICES FINANCIER": 0.0005,
+   "AGROALIMENT BOISSO": 0.3,
+   "PROD MENAGER SOIN": 0.002,
+   "DISTRIBUTION": 0.2999,
+   "BATIM MATE CONSTRU": 0.0977,
+   "MATERIAUX DE BASE": 0.0
+  },
+  "2026-01-30 00:00:00": {
+   "BANQUES": 0.3,
+   "ASSURANCES": 0.0,
+   "SERVICES FINANCIER": 0.0012,
+   "AGROALIMENT BOISSO": 0.3,
+   "PROD MENAGER SOIN": 0.0018,
+   "DISTRIBUTION": 0.2999,
+   "BATIM MATE CONSTRU": 0.0972,
+   "MATERIAUX DE BASE": 0.0
+  },
+  "2026-02-27 00:00:00": {
+   "BANQUES": 0.3,
+   "ASSURANCES": 0.0,
+   "SERVICES FINANCIER": 0.002,
+   "AGROALIMENT BOISSO": 0.3,
+   "PROD MENAGER SOIN": 0.0018,
+   "DISTRIBUTION": 0.2999,
+   "BATIM MATE CONSTRU": 0.0964,
+   "MATERIAUX DE BASE": 0.0
+  },
+  "2026-03-31 00:00:00": {
+   "BANQUES": 0.3,
+   "ASSURANCES": 0.0,
+   "SERVICES FINANCIER": 0.0021,
+   "AGROALIMENT BOISSO": 0.3,
+   "PROD MENAGER SOIN": 0.0,
+   "DISTRIBUTION": 0.3,
+   "BATIM MATE CONSTRU": 0.0965,
+   "MATERIAUX DE BASE": 0.0014
+  },
+  "2026-04-30 00:00:00": {
+   "BANQUES": 0.3,
+   "ASSURANCES": 0.098,
+   "SERVICES FINANCIER": 0.002,
+   "AGROALIMENT BOISSO": 0.3,
+   "PROD MENAGER SOIN": 0.0,
+   "DISTRIBUTION": 0.3,
+   "BATIM MATE CONSTRU": 0.0,
+   "MATERIAUX DE BASE": 0.0
+  },
+  "2026-05-29 00:00:00": {
+   "BANQUES": 0.2999,
+   "ASSURANCES": 0.0981,
+   "SERVICES FINANCIER": 0.002,
+   "AGROALIMENT BOISSO": 0.3,
+   "PROD MENAGER SOIN": 0.0,
+   "DISTRIBUTION": 0.2999,
+   "BATIM MATE CONSTRU": 0.0,
+   "MATERIAUX DE BASE": 0.0
+  }
+ },
+ "mvd_weights": {
+  "2024-12-31 00:00:00": {
+   "BANQUES": 0.2356,
+   "ASSURANCES": 0.1317,
+   "SERVICES FINANCIER": 0.1513,
+   "AGROALIMENT BOISSO": 0.0841,
+   "PROD MENAGER SOIN": 0.0542,
+   "DISTRIBUTION": 0.2043,
+   "BATIM MATE CONSTRU": 0.0634,
+   "MATERIAUX DE BASE": 0.0754
+  },
+  "2025-01-31 00:00:00": {
+   "BANQUES": 0.1683,
+   "ASSURANCES": 0.1993,
+   "SERVICES FINANCIER": 0.155,
+   "AGROALIMENT BOISSO": 0.0941,
+   "PROD MENAGER SOIN": 0.09,
+   "DISTRIBUTION": 0.1918,
+   "BATIM MATE CONSTRU": 0.0241,
+   "MATERIAUX DE BASE": 0.0773
+  },
+  "2025-02-28 00:00:00": {
+   "BANQUES": 0.1658,
+   "ASSURANCES": 0.1957,
+   "SERVICES FINANCIER": 0.1573,
+   "AGROALIMENT BOISSO": 0.109,
+   "PROD MENAGER SOIN": 0.0864,
+   "DISTRIBUTION": 0.1915,
+   "BATIM MATE CONSTRU": 0.025,
+   "MATERIAUX DE BASE": 0.0693
+  },
+  "2025-03-28 00:00:00": {
+   "BANQUES": 0.1609,
+   "ASSURANCES": 0.1741,
+   "SERVICES FINANCIER": 0.1712,
+   "AGROALIMENT BOISSO": 0.1233,
+   "PROD MENAGER SOIN": 0.066,
+   "DISTRIBUTION": 0.1873,
+   "BATIM MATE CONSTRU": 0.0372,
+   "MATERIAUX DE BASE": 0.08
+  },
+  "2025-04-30 00:00:00": {
+   "BANQUES": 0.1554,
+   "ASSURANCES": 0.174,
+   "SERVICES FINANCIER": 0.1776,
+   "AGROALIMENT BOISSO": 0.1251,
+   "PROD MENAGER SOIN": 0.0739,
+   "DISTRIBUTION": 0.1807,
+   "BATIM MATE CONSTRU": 0.029,
+   "MATERIAUX DE BASE": 0.0843
+  },
+  "2025-05-30 00:00:00": {
+   "BANQUES": 0.1643,
+   "ASSURANCES": 0.1812,
+   "SERVICES FINANCIER": 0.1696,
+   "AGROALIMENT BOISSO": 0.1295,
+   "PROD MENAGER SOIN": 0.069,
+   "DISTRIBUTION": 0.1812,
+   "BATIM MATE CONSTRU": 0.032,
+   "MATERIAUX DE BASE": 0.0733
+  },
+  "2025-06-30 00:00:00": {
+   "BANQUES": 0.1614,
+   "ASSURANCES": 0.1788,
+   "SERVICES FINANCIER": 0.1308,
+   "AGROALIMENT BOISSO": 0.1524,
+   "PROD MENAGER SOIN": 0.0497,
+   "DISTRIBUTION": 0.1903,
+   "BATIM MATE CONSTRU": 0.0508,
+   "MATERIAUX DE BASE": 0.0858
+  },
+  "2025-07-31 00:00:00": {
+   "BANQUES": 0.166,
+   "ASSURANCES": 0.1934,
+   "SERVICES FINANCIER": 0.1296,
+   "AGROALIMENT BOISSO": 0.1559,
+   "PROD MENAGER SOIN": 0.0587,
+   "DISTRIBUTION": 0.1821,
+   "BATIM MATE CONSTRU": 0.0543,
+   "MATERIAUX DE BASE": 0.06
+  },
+  "2025-08-29 00:00:00": {
+   "BANQUES": 0.1694,
+   "ASSURANCES": 0.1984,
+   "SERVICES FINANCIER": 0.1375,
+   "AGROALIMENT BOISSO": 0.1366,
+   "PROD MENAGER SOIN": 0.0593,
+   "DISTRIBUTION": 0.1813,
+   "BATIM MATE CONSTRU": 0.0541,
+   "MATERIAUX DE BASE": 0.0634
+  },
+  "2025-09-30 00:00:00": {
+   "BANQUES": 0.1626,
+   "ASSURANCES": 0.1713,
+   "SERVICES FINANCIER": 0.1327,
+   "AGROALIMENT BOISSO": 0.1344,
+   "PROD MENAGER SOIN": 0.0683,
+   "DISTRIBUTION": 0.1823,
+   "BATIM MATE CONSTRU": 0.0641,
+   "MATERIAUX DE BASE": 0.0844
+  },
+  "2025-10-31 00:00:00": {
+   "BANQUES": 0.1799,
+   "ASSURANCES": 0.1546,
+   "SERVICES FINANCIER": 0.1162,
+   "AGROALIMENT BOISSO": 0.1363,
+   "PROD MENAGER SOIN": 0.0792,
+   "DISTRIBUTION": 0.1823,
+   "BATIM MATE CONSTRU": 0.0708,
+   "MATERIAUX DE BASE": 0.0808
+  },
+  "2025-11-28 00:00:00": {
+   "BANQUES": 0.1732,
+   "ASSURANCES": 0.1493,
+   "SERVICES FINANCIER": 0.1288,
+   "AGROALIMENT BOISSO": 0.1336,
+   "PROD MENAGER SOIN": 0.0694,
+   "DISTRIBUTION": 0.194,
+   "BATIM MATE CONSTRU": 0.0665,
+   "MATERIAUX DE BASE": 0.0852
+  },
+  "2025-12-31 00:00:00": {
+   "BANQUES": 0.1855,
+   "ASSURANCES": 0.1105,
+   "SERVICES FINANCIER": 0.1411,
+   "AGROALIMENT BOISSO": 0.136,
+   "PROD MENAGER SOIN": 0.0826,
+   "DISTRIBUTION": 0.2021,
+   "BATIM MATE CONSTRU": 0.0611,
+   "MATERIAUX DE BASE": 0.081
+  },
+  "2026-01-30 00:00:00": {
+   "BANQUES": 0.1619,
+   "ASSURANCES": 0.115,
+   "SERVICES FINANCIER": 0.1447,
+   "AGROALIMENT BOISSO": 0.1359,
+   "PROD MENAGER SOIN": 0.0645,
+   "DISTRIBUTION": 0.218,
+   "BATIM MATE CONSTRU": 0.1073,
+   "MATERIAUX DE BASE": 0.0527
+  },
+  "2026-02-27 00:00:00": {
+   "BANQUES": 0.1555,
+   "ASSURANCES": 0.1168,
+   "SERVICES FINANCIER": 0.1454,
+   "AGROALIMENT BOISSO": 0.1427,
+   "PROD MENAGER SOIN": 0.0822,
+   "DISTRIBUTION": 0.1929,
+   "BATIM MATE CONSTRU": 0.1069,
+   "MATERIAUX DE BASE": 0.0575
+  },
+  "2026-03-31 00:00:00": {
+   "BANQUES": 0.1681,
+   "ASSURANCES": 0.1229,
+   "SERVICES FINANCIER": 0.1269,
+   "AGROALIMENT BOISSO": 0.1602,
+   "PROD MENAGER SOIN": 0.0815,
+   "DISTRIBUTION": 0.1806,
+   "BATIM MATE CONSTRU": 0.122,
+   "MATERIAUX DE BASE": 0.0379
+  },
+  "2026-04-30 00:00:00": {
+   "BANQUES": 0.1938,
+   "ASSURANCES": 0.0991,
+   "SERVICES FINANCIER": 0.12,
+   "AGROALIMENT BOISSO": 0.1714,
+   "PROD MENAGER SOIN": 0.0454,
+   "DISTRIBUTION": 0.1869,
+   "BATIM MATE CONSTRU": 0.1288,
+   "MATERIAUX DE BASE": 0.0546
+  },
+  "2026-05-29 00:00:00": {
+   "BANQUES": 0.1601,
+   "ASSURANCES": 0.1171,
+   "SERVICES FINANCIER": 0.1261,
+   "AGROALIMENT BOISSO": 0.1827,
+   "PROD MENAGER SOIN": 0.0702,
+   "DISTRIBUTION": 0.1885,
+   "BATIM MATE CONSTRU": 0.1532,
+   "MATERIAUX DE BASE": 0.002
+  }
+ },
+ "importance": {
+  "mom_5": 8.184510591641159e-05,
+  "mom_21": 0.0034326494950750797,
+  "rsi_14": 0.004131337920042966,
+  "mkt_mom_21": 0.004364253287704578,
+  "mkt_vol_21": 0.006106048647485063,
+  "zero_21": 0.007043962415158467,
+  "dd_63": 0.007204630298908177,
+  "rel_21": 0.00832065378262814,
+  "dist_ma50": 0.010105615370222466,
+  "mom_63": 0.033319679024143324,
+  "range_21": 0.04111058329317017,
+  "vol_21": 0.054051626900750174,
+  "vol_63": 0.10288673860115116
+ },
+ "ic_m": {
+  "2025-01-31 00:00:00": -0.14285714285714288,
+  "2025-02-28 00:00:00": -0.14285714285714288,
+  "2025-03-28 00:00:00": 0.3571428571428572,
+  "2025-04-30 00:00:00": 0.28571428571428575,
+  "2025-05-30 00:00:00": 0.4285714285714286,
+  "2025-06-30 00:00:00": -0.1666666666666667,
+  "2025-07-31 00:00:00": 0.30952380952380953,
+  "2025-08-29 00:00:00": 0.4761904761904762,
+  "2025-09-30 00:00:00": 0.4285714285714286,
+  "2025-10-31 00:00:00": 0.6428571428571429,
+  "2025-11-28 00:00:00": -0.5476190476190477,
+  "2025-12-31 00:00:00": 0.4761904761904762,
+  "2026-01-30 00:00:00": 0.4047619047619048,
+  "2026-02-27 00:00:00": -0.07142857142857144,
+  "2026-03-31 00:00:00": 0.07142857142857144,
+  "2026-04-30 00:00:00": 0.28571428571428575
+ },
+ "n_reb": 18
+}
