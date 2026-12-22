@@ -1,0 +1,12 @@
+,Alerte suivie d'un krach (1),Alerte suivie d'un krach (2),Fausse alerte
+mois du signal,2009-03,2002-10,2008-12
+score,0.46,0.21,0.351
+Momentum mois suivant,-34.4%,-16.4%,-2.2%
+règle Anchors,mkt_ret_12m ≤ -0.164 ET mkt_ret_24m ≤ -0.162 ET mkt_vol_12m > 0.0521 ET wml_beta_24m ≤ -0.249,mkt_ret_12m ≤ -0.0456 ET mkt_ret_24m ≤ -0.162 ET mkt_vol_12m > 0.0521 ET wml_beta_24m ≤ -0.503,mkt_ret_12m ≤ -0.0456 ET mkt_ret_24m ≤ -0.162 ET mkt_vol_12m > 0.0521 ET wml_beta_24m ≤ -0.249
+conditions,4,4,4
+précision (perturb.),0.56,0.689,0.549
+"précision ≥ 0,8",False,False,False
+couverture (train),0.033,0.032,0.041
+contributions SHAP principales,mkt_ret_24m +4.23; mkt_ret_12m +2.34; wml_beta_24m +1.57,mkt_ret_24m +4.00; wml_beta_24m +2.12; mkt_ret_12m +1.50,mkt_ret_24m +4.37; mkt_ret_12m +2.59; wml_vol_12m +1.37
+variables de la règle parmi le top SHAP,3/4,3/4,3/4
+conditions poussant vers l'alerte (SHAP>0),4/4,4/4,4/4

@@ -1,0 +1,7 @@
+cible,règle,si…,conditions,précision Anchors,précision val,couverture train,couverture val,mois val,mois nouveaux apportés,krachs val,basculements/an,"coût (pb/an, 10 pb)","coût (pb/an, 25 pb)",sans dispersion (transférable)
+crash_10,R1,mkt_ret_24m ≤ -0.162 ET mkt_vol_12m > 0.0521 ET wml_beta_24m ≤ -0.249 ET dispersion > 0.0444,4,0.468,0.875,0.031,0.048,8,34,2/6,0.719,7.186,17.964,False
+crash_10,R2,mkt_ret_24m ≤ -0.162 ET wml_beta_24m ≤ -0.503 ET dispersion > 0.0444,3,0.554,0.833,0.027,0.036,6,3,2/6,0.575,5.749,14.371,False
+crash_10,R3,mkt_ret_12m ≤ -0.0456 ET mkt_ret_24m ≤ -0.162 ET wml_beta_24m ≤ -0.503 ET dispersion > 0.0444,4,0.631,0.833,0.026,0.036,6,0,2/6,0.575,5.749,14.371,False
+crash_8,R1,mkt_ret_24m ≤ -0.162 ET dispersion > 0.0444,2,0.541,0.846,0.036,0.078,13,44,4/13,1.006,10.06,25.15,False
+crash_8,R2,mkt_vol_12m > 0.04 ET wml_beta_24m ≤ 0.0272 ET dispersion > 0.0444,3,0.156,0.846,0.066,0.078,13,28,4/13,1.15,11.497,28.743,False
+crash_8,R3,mkt_ret_12m ≤ -0.0456 ET mkt_ret_24m ≤ -0.162 ET dispersion > 0.0444,3,0.596,0.846,0.033,0.078,13,0,4/13,1.006,10.06,25.15,False

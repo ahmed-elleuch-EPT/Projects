@@ -1,0 +1,13 @@
+cible,variable,|SHAP| moyen (val),part de l'importance,rang SHAP,fréquence dans les règles (alertes train),rang règles
+crash_10,mkt_ret_12m,0.692,0.181,3,0.97,2
+crash_10,mkt_ret_24m,1.293,0.338,1,1.0,1
+crash_10,mkt_vol_12m,0.195,0.051,5,0.97,2
+crash_10,wml_vol_12m,0.363,0.095,4,0.061,5
+crash_10,wml_beta_24m,1.15,0.3,2,0.939,4
+crash_10,dispersion,0.138,0.036,6,0.061,5
+crash_8,mkt_ret_12m,0.417,0.15,4,0.897,1
+crash_8,mkt_ret_24m,0.824,0.297,1,0.897,1
+crash_8,mkt_vol_12m,0.103,0.037,6,0.179,6
+crash_8,wml_vol_12m,0.434,0.156,3,0.692,4
+crash_8,wml_beta_24m,0.411,0.148,5,0.462,5
+crash_8,dispersion,0.587,0.211,2,0.769,3

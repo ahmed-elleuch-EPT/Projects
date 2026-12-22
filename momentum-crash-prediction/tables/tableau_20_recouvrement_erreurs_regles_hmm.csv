@@ -1,0 +1,3 @@
+période,fausses alertes règles,fausses alertes HMM,communes,Jaccard,krachs manqués par les règles,… par le HMM,… par les deux
+validation,7,54,7,0.13,4,0,0
+test,0,33,0,0.0,3,3,3

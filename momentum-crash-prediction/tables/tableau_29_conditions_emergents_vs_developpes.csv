@@ -1,0 +1,4 @@
+groupe,marchés,marchés avec règle locale,règles d'alerte analysées,marché baissier 24 m,marché baissier 12 m,volatilité marché élevée,volatilité Momentum élevée,bêta Momentum bas,médiane locale mkt_vol_12m|Q50,médiane locale mkt_ret_24m|Q10,médiane locale wml_vol_12m|Q50
+developed,22.0,6.0,115.0,0.2,0.661,0.557,0.322,0.209,0.053,-0.314,0.04
+emerging,17.0,6.0,81.0,0.358,0.84,0.309,0.494,0.309,0.077,-0.483,0.057
+États-Unis (train),,,,,,,,,0.04,-0.162,0.029

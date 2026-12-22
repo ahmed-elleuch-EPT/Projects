@@ -1,0 +1,5 @@
+groupe,pays,obs train,krachs −10 % train,obs val,krachs −10 % val,obs test,krachs −10 % test,krachs −8 % test
+developed,22,2664,51,3674,149,2882,53,95
+emerging,17,1234,89,2687,117,2165,54,94
+frontier,1,0,0,100,1,131,0,0
+Total,40,3898,140,6461,267,5178,107,189

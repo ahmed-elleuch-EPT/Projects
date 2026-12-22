@@ -1,0 +1,4 @@
+règle,si…,conditions,couverture train,mois val,couverture val,précision val,krachs val dans la règle,"précision ≥ 0,8 (critère du protocole)"
+T1,mkt_ret_12m ≤ -0.0456 ET mkt_ret_24m ≤ -0.162 ET wml_beta_24m ≤ -0.249,3,0.052,29,0.174,0.69,5,False
+T2,mkt_ret_12m ≤ 0.0898 ET mkt_ret_24m ≤ -0.162 ET wml_beta_24m ≤ -0.249,3,0.056,31,0.186,0.677,5,False
+T3,mkt_ret_12m ≤ -0.0456 ET mkt_ret_24m ≤ -0.162 ET wml_beta_24m ≤ 0.0272,3,0.073,32,0.192,0.625,5,False

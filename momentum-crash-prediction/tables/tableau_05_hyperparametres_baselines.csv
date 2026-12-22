@@ -1,0 +1,5 @@
+modèle,grille,retenu,AUC validation
+HMM (Student),"K ∈ {2,3} × ν ∈ {10,5,3}",K=2; nu=10,0.8644
+Logistique L1,7 configurations,C=0.1,0.9327
+LDA,6 configurations,shrinkage=0.6,0.9203
+Arbre,12 configurations,max_depth=3; min_samples_leaf=20,0.9115

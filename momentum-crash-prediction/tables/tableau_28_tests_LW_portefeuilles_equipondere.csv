@@ -1,0 +1,11 @@
+coût (pb),comparaison,ΔSharpe,p (LW),p Holm
+10,J transféré contre G (HMM état),-0.031,0.663,1.0
+10,J transféré contre Momentum permanent,0.147,0.004,0.02
+10,GB transféré contre HMM score,-0.051,0.525,1.0
+10,J local contre G (HMM état),-0.167,0.009,0.027
+10,G (HMM état) contre Momentum permanent,0.178,0.006,0.024
+25,J transféré contre G (HMM état),-0.026,0.717,1.0
+25,J transféré contre Momentum permanent,0.131,0.006,0.03
+25,GB transféré contre HMM score,-0.04,0.615,1.0
+25,J local contre G (HMM état),-0.148,0.013,0.044
+25,G (HMM état) contre Momentum permanent,0.158,0.011,0.044

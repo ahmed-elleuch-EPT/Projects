@@ -1,0 +1,9 @@
+,crash_10,crash_8
+Spearman SHAP / fréquence règles,0.618,0.754
+"recouvrement top-3 (hasard 1,5)",2,2
+alertes de validation,21,22
+recouvrement local règle / top-k SHAP,0.762,0.864
+… attendu au hasard,0.667,0.667
+conditions poussant vers l'alerte (SHAP>0),0.881,0.864
+top-3 SHAP,"mkt_ret_24m, wml_beta_24m, mkt_ret_12m","mkt_ret_24m, dispersion, wml_vol_12m"
+top-3 règles,"mkt_ret_24m, mkt_ret_12m, mkt_vol_12m","mkt_ret_12m, mkt_ret_24m, dispersion"

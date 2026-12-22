@@ -1,0 +1,7 @@
+cible,règle,couverture val,précision val,couverture test,mois test,précision test (alerte du modèle),krachs test dans la règle,basculements/an (test),"coût (pb/an, 10 pb)","coût (pb/an, 25 pb)"
+crash_10,R1,0.048,0.875,0.0,0,,0/3,0.0,0.0,0.0
+crash_10,R2,0.036,0.833,0.0,0,,0/3,0.0,0.0,0.0
+crash_10,R3,0.036,0.833,0.0,0,,0/3,0.0,0.0,0.0
+crash_8,R1,0.078,0.846,0.0,0,,0/4,0.0,0.0,0.0
+crash_8,R2,0.078,0.846,0.164,25,0.0,1/4,1.737,17.368,43.421
+crash_8,R3,0.078,0.846,0.0,0,,0/4,0.0,0.0,0.0

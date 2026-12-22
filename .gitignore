@@ -9,3 +9,4 @@ __pycache__/
 *.toc
 *.nav
 *.snm
+processed/

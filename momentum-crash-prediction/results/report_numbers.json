@@ -1,0 +1,11 @@
+{
+ "AUC val GB (\u221210 %)": 0.9057971014492754,
+ "AUC val HMM (\u221210 %)": 0.8643892339544513,
+ "seuil d'alerte GB": 0.04962721135346306,
+ "nb r\u00e8gles \u221210 %": 3,
+ "nb r\u00e8gles \u22128 %": 3,
+ "Sharpe pooled J": 0.9514021949737015,
+ "Sharpe pooled G": 0.9827203635246462,
+ "\u0394Sharpe moyen J\u2212G par pays": 0.02848229514918139,
+ "pr\u00e9cision test moyenne r\u00e8gles transf\u00e9r\u00e9es": 0.17145519603852935
+}

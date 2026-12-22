@@ -1,0 +1,6 @@
+modèle,rappel à FAR ≤ 5%,rappel à FAR ≤ 10%,rappel à FAR ≤ 20%,rappel à FAR ≤ 34% (règle d'état HMM)
+HMM,2/6 (FAR 5.0%),2/6 (FAR 9.9%),4/6 (FAR 19.9%),6/6 (FAR 33.5%)
+Logistique L1,4/6 (FAR 5.0%),4/6 (FAR 9.9%),5/6 (FAR 19.9%),6/6 (FAR 33.5%)
+LDA,2/6 (FAR 5.0%),5/6 (FAR 9.9%),5/6 (FAR 19.9%),6/6 (FAR 33.5%)
+Arbre,2/6 (FAR 1.9%),2/6 (FAR 1.9%),5/6 (FAR 18.0%),6/6 (FAR 32.3%)
+Gradient boosting,4/6 (FAR 5.0%),5/6 (FAR 9.9%),5/6 (FAR 19.9%),5/6 (FAR 33.5%)

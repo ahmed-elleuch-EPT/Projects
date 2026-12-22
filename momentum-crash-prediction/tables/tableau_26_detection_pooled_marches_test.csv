@@ -1,0 +1,7 @@
+méthode,AUC (pooled),rappel,krachs détectés,précision,FAR,alertes,taux de base de krach
+J transféré,,0.196,21/107,0.042,0.094,499,0.021
+GB transféré,0.703,0.112,12/107,0.09,0.024,133,0.021
+G (HMM état),,0.486,52/107,0.047,0.208,1105,0.021
+HMM score,0.758,0.346,37/107,0.04,0.176,929,0.021
+J local,,0.019,2/107,0.025,0.015,80,0.021
+GB local,,0.056,6/107,0.04,0.029,151,0.021
