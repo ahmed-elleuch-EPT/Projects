@@ -7,6 +7,7 @@ Projects in stochastic simulation, quantitative finance and machine learning, bu
 | [Bermudan option pricer](bermudan-option-pricer) | Prices European, Bermudan and American options on a binomial tree, checked against Black–Scholes and a Longstaff–Schwartz Monte Carlo (200,000 paths, 95% confidence intervals); 13 unit tests | Python, NumPy, pytest |
 | [Agent-based market lab](agent-based-market-lab) | Simulated limit order book where the price emerges from market makers, momentum, mean-reversion and informed traders; multi-seed experiments on liquidity and adverse selection | Python, pandas |
 | [Portfolio management on the Tunis Stock Exchange](portfolio-management-bvmt) | 1,000,000 TND fund over 366 out-of-sample days: Markowitz, risk parity and random-forest allocation against the TUNINDEX | Python, scikit-learn, LaTeX |
+| [Maritime accident severity prediction](maritime-accident-severity) | 4-class severity prediction on 4,068 accidents using only pre-incident data: leakage audit, 7 models compared by cross-validation, tuned LightGBM (macro AUC 0.81), Streamlit prototype | Python, LightGBM, XGBoost, Streamlit |
 
 Each folder has its own README with the method, results and run instructions.
 
